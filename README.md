@@ -19,9 +19,8 @@ Available materials:
 
 **Prerequisites:** gfortran (≥ 9). SUNDIALS v7 is vendored in the repository under `SUNDIALS/INSTDIR/` — no separate installation is required.
 
-1. Open `Makefile` and set the two paths at the top to match your system:
+1. Open `Makefile` and set the gfortran path at the top to match your system:
    ```makefile
-   prefix = /path/to/repo/SUNDIALS/INSTDIR   # vendored install; contains fortran/ and lib64/
    F90    = /path/to/gfortran
    ```
 2. Compile:
@@ -87,7 +86,7 @@ Run them in this order:
 
 | Step | Directory | Description |
 |------|-----------|-------------|
-| 1 | `examples/ESFR_pin/base_irradiation/` | Base irradiation up to 600 days; produces a restart file used by the transient cases |
+| 1 | `examples/ESFR_pin/base_irradiation/` | Base irradiation up to 600 days|
 | 2 | `examples/ESFR_pin/ULOF_transient/` | Unprotected Loss Of Flow (ULOF) transient restarted from the irradiated pin |
 | 3 | `examples/ESFR_pin/UTOP_transient/` | Unprotected Transient Over Power (UTOP) transient restarted from the irradiated pin |
 
