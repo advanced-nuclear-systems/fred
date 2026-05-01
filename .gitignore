@@ -1,4 +1,19 @@
+# FORTRAN 
 *.o
 *.x
 *.mod
 venv-postprocess-fred
+
+# Python-compiled / optimized / DLL files
+__pycache__/
+
+# FRED output files
+outfrd*
+rstfrd*
+
+# plotting — exclude generated figures in examples/, but keep doc/ images
+examples/**/*.png
+examples/**/*.pdf
+# re-include reference solution plots stored in ref_results/ subfolders
+!examples/*/ref_results/*.png
+!examples/*/ref_results/*.pdf

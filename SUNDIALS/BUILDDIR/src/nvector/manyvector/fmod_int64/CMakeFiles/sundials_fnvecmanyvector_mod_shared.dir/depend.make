@@ -1,0 +1,2 @@
+# Empty dependencies file for sundials_fnvecmanyvector_mod_shared.
+# This may be replaced when dependencies are built.

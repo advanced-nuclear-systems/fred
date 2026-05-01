@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsundials_fsunmatrixdense_mod.a CMakeFiles/sundials_fsunmatrixdense_mod_obj_static.dir/fsunmatrix_dense_mod.f90.o CMakeFiles/sundials_fsunmatrixdense_mod_obj_static.dir/fsunmatrix_dense_mod.c.o
+/usr/bin/ranlib libsundials_fsunmatrixdense_mod.a

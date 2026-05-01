@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsundials_fsunmatrixsparse_mod.a CMakeFiles/sundials_fsunmatrixsparse_mod_obj_static.dir/fsunmatrix_sparse_mod.f90.o CMakeFiles/sundials_fsunmatrixsparse_mod_obj_static.dir/fsunmatrix_sparse_mod.c.o
+/usr/bin/ranlib libsundials_fsunmatrixsparse_mod.a

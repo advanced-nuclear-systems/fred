@@ -1,0 +1,1 @@
+/opt/psi/Programming/gcc/13.1.0/bin/gcc -O2 -g -DNDEBUG CMakeFiles/ltest.dir/ltest.c.o -o ltest 

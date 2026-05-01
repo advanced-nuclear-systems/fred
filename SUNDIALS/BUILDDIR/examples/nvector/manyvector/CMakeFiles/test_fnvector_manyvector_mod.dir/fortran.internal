@@ -1,0 +1,5 @@
+# The fortran modules provided by this target.
+provides
+ test_fnvector.mod
+ test_nvector_manyvector.mod
+ test_utilities.mod

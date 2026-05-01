@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsundials_fsunnonlinsolnewton_mod.a CMakeFiles/sundials_fsunnonlinsolnewton_mod_obj_static.dir/fsunnonlinsol_newton_mod.f90.o CMakeFiles/sundials_fsunnonlinsolnewton_mod_obj_static.dir/fsunnonlinsol_newton_mod.c.o
+/usr/bin/ranlib libsundials_fsunnonlinsolnewton_mod.a

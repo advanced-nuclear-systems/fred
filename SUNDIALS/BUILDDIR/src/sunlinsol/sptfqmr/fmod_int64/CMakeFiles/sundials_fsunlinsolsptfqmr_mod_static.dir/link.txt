@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsundials_fsunlinsolsptfqmr_mod.a CMakeFiles/sundials_fsunlinsolsptfqmr_mod_obj_static.dir/fsunlinsol_sptfqmr_mod.f90.o CMakeFiles/sundials_fsunlinsolsptfqmr_mod_obj_static.dir/fsunlinsol_sptfqmr_mod.c.o
+/usr/bin/ranlib libsundials_fsunlinsolsptfqmr_mod.a
