@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsundials_fnvecmanyvector_mod.a CMakeFiles/sundials_fnvecmanyvector_mod_obj_static.dir/fnvector_manyvector_mod.f90.o CMakeFiles/sundials_fnvecmanyvector_mod_obj_static.dir/fnvector_manyvector_mod.c.o
+/usr/bin/ranlib libsundials_fnvecmanyvector_mod.a

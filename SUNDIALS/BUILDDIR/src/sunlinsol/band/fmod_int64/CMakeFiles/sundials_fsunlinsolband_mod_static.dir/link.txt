@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsundials_fsunlinsolband_mod.a CMakeFiles/sundials_fsunlinsolband_mod_obj_static.dir/fsunlinsol_band_mod.f90.o CMakeFiles/sundials_fsunlinsolband_mod_obj_static.dir/fsunlinsol_band_mod.c.o
+/usr/bin/ranlib libsundials_fsunlinsolband_mod.a

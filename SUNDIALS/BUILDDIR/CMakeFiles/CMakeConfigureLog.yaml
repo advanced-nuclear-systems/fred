@@ -1,0 +1,1172 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeDetermineSystem.cmake:204 (message)"
+      - "CMakeLists.txt:31 (project)"
+    message: |
+      The system is: Linux - 3.10.0-1160.80.1.el7.x86_64 - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:31 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /opt/psi/Programming/gcc/13.1.0/bin/gcc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/3.26.3/CompilerIdC/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:31 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-vHl5aW"
+      binary: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-vHl5aW"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-vHl5aW
+        
+        Run Build Command(s):/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ec13c/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_ec13c.dir/build.make CMakeFiles/cmTC_ec13c.dir/build
+        gmake[1]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-vHl5aW'
+        Building C object CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.o
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc   -v -o CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.o -c /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/opt/psi/Programming/gcc/13.1.0/bin/gcc
+        Target: x86_64-pc-linux-gnu
+        Configured with: /var/tmp/gsell/gcc-13.1.0/src/configure --prefix=/opt/psi/Programming/gcc/13.1.0 --enable-languages=c,c++,objc,obj-c++,lto,fortran,go --with-gmp=/opt/psi/Libraries/gmp/6.2.1 --with-mpfr=/opt/psi/Libraries/mpfr/4.2.0 --with-mpc=/opt/psi/Libraries/mpc/1.3.1 --enable-lto --disable-multilib --with-pkgversion=''\\''PSI Environment Module'\\''' --with-build-config=bootstrap-debug
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 13.1.0 ('PSI Environment Module') 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ec13c.dir/'
+         /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/cc1 -quiet -v -iprefix /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/ /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_ec13c.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccStXhMZ.s
+        GNU C17 ('PSI Environment Module') version 13.1.0 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 13.1.0, GMP version 6.2.1, MPFR version 4.2.0, MPC version 1.3.1, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../x86_64-pc-linux-gnu/include"
+        ignoring duplicate directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include"
+        ignoring duplicate directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../include"
+        ignoring duplicate directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed"
+        ignoring nonexistent directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../x86_64-pc-linux-gnu/include"
+        ignoring duplicate directory "/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/include
+         /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/include
+         /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/pstl/include
+         /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include
+         /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/include
+         /opt/psi/Programming/Python/3.9.10/include
+         /opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/include
+         /opt/psi/Programming/gcc/13.1.0/include
+         /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include
+         /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed
+         /usr/local/include
+         /usr/include
+        End of search list.
+        Compiler executable checksum: 4254abc29aefb53f238c693ac9622b08
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ec13c.dir/'
+         as -v --64 -o CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.o /tmp/ccStXhMZ.s
+        GNU assembler version 2.27 (x86_64-redhat-linux) using BFD version version 2.27-44.base.el7_9.1
+        COMPILER_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/
+        LIBRARY_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/:/opt/psi/Programming/Python/3.9.10/lib64/../lib64/:/opt/psi/Programming/Python/3.9.10/lib/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib64/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib/../lib64/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/opt/psi/Programming/Python/3.9.10/lib64/:/opt/psi/Programming/Python/3.9.10/lib/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/:/opt/psi/Programming/gcc/13.1.0/lib64/:/opt/psi/Programming/gcc/13.1.0/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4/:/usr/lib/x86_64-linux-gnu/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_ec13c
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ec13c.dir/link.txt --verbose=1
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc  -v CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.o -o cmTC_ec13c 
+        Using built-in specs.
+        COLLECT_GCC=/opt/psi/Programming/gcc/13.1.0/bin/gcc
+        COLLECT_LTO_WRAPPER=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/lto-wrapper
+        Target: x86_64-pc-linux-gnu
+        Configured with: /var/tmp/gsell/gcc-13.1.0/src/configure --prefix=/opt/psi/Programming/gcc/13.1.0 --enable-languages=c,c++,objc,obj-c++,lto,fortran,go --with-gmp=/opt/psi/Libraries/gmp/6.2.1 --with-mpfr=/opt/psi/Libraries/mpfr/4.2.0 --with-mpc=/opt/psi/Libraries/mpc/1.3.1 --enable-lto --disable-multilib --with-pkgversion=''\\''PSI Environment Module'\\''' --with-build-config=bootstrap-debug
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 13.1.0 ('PSI Environment Module') 
+        COMPILER_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/
+        LIBRARY_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/:/opt/psi/Programming/Python/3.9.10/lib64/../lib64/:/opt/psi/Programming/Python/3.9.10/lib/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib64/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib/../lib64/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/opt/psi/Programming/Python/3.9.10/lib64/:/opt/psi/Programming/Python/3.9.10/lib/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/:/opt/psi/Programming/gcc/13.1.0/lib64/:/opt/psi/Programming/gcc/13.1.0/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4/:/usr/lib/x86_64-linux-gnu/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ec13c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ec13c.'
+         /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/collect2 -plugin /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/liblto_plugin.so -plugin-opt=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc1Hhfi4.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_ec13c /lib/../lib64/crt1.o /lib/../lib64/crti.o /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtbegin.o -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0 -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc -L/opt/psi/Programming/Python/3.9.10/lib64/../lib64 -L/opt/psi/Programming/Python/3.9.10/lib/../lib64 -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64 -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64 -L/opt/psi/Programming/gcc/13.1.0/lib64/../lib64 -L/opt/psi/Programming/gcc/13.1.0/lib/../lib64 -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/opt/psi/Programming/Python/3.9.10/lib64 -L/opt/psi/Programming/Python/3.9.10/lib -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64 -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib -L/opt/psi/Programming/gcc/13.1.0/lib64 -L/opt/psi/Programming/gcc/13.1.0/lib -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64 -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7 -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7 -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4 -L/usr/lib/x86_64-linux-gnu -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../.. CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtend.o /lib/../lib64/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ec13c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ec13c.'
+        gmake[1]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-vHl5aW'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:31 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/include]
+          add: [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/include]
+          add: [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/pstl/include]
+          add: [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include]
+          add: [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/include]
+          add: [/opt/psi/Programming/Python/3.9.10/include]
+          add: [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/include]
+          add: [/opt/psi/Programming/gcc/13.1.0/include]
+          add: [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include]
+          add: [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed]
+          add: [/usr/local/include]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/include] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/include]
+        collapse include dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/include] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/include]
+        collapse include dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/pstl/include] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/pstl/include]
+        collapse include dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include]
+        collapse include dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/include] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/include]
+        collapse include dir [/opt/psi/Programming/Python/3.9.10/include] ==> [/opt/psi/Programming/Python/3.9.10/include]
+        collapse include dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/include] ==> [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/include]
+        collapse include dir [/opt/psi/Programming/gcc/13.1.0/include] ==> [/opt/psi/Programming/gcc/13.1.0/include]
+        collapse include dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include] ==> [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/include]
+        collapse include dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed] ==> [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/include;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/include;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/pstl/include;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/include;/opt/psi/Programming/Python/3.9.10/include;/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/include;/opt/psi/Programming/gcc/13.1.0/include;/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/include;/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed;/usr/local/include;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeDetermineCompilerABI.cmake:152 (message)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:31 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-vHl5aW]
+        ignore line: []
+        ignore line: [Run Build Command(s):/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ec13c/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_ec13c.dir/build.make CMakeFiles/cmTC_ec13c.dir/build]
+        ignore line: [gmake[1]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-vHl5aW']
+        ignore line: [Building C object CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/opt/psi/Programming/gcc/13.1.0/bin/gcc   -v -o CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.o -c /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/opt/psi/Programming/gcc/13.1.0/bin/gcc]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: /var/tmp/gsell/gcc-13.1.0/src/configure --prefix=/opt/psi/Programming/gcc/13.1.0 --enable-languages=c c++ objc obj-c++ lto fortran go --with-gmp=/opt/psi/Libraries/gmp/6.2.1 --with-mpfr=/opt/psi/Libraries/mpfr/4.2.0 --with-mpc=/opt/psi/Libraries/mpc/1.3.1 --enable-lto --disable-multilib --with-pkgversion=''\\''PSI Environment Module'\\''' --with-build-config=bootstrap-debug]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 13.1.0 ('PSI Environment Module') ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ec13c.dir/']
+        ignore line: [ /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/cc1 -quiet -v -iprefix /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/ /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_ec13c.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccStXhMZ.s]
+        ignore line: [GNU C17 ('PSI Environment Module') version 13.1.0 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 13.1.0  GMP version 6.2.1  MPFR version 4.2.0  MPC version 1.3.1  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [ignoring duplicate directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include"]
+        ignore line: [ignoring duplicate directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../include"]
+        ignore line: [ignoring duplicate directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [ignoring duplicate directory "/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/include]
+        ignore line: [ /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/include]
+        ignore line: [ /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/pstl/include]
+        ignore line: [ /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include]
+        ignore line: [ /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/include]
+        ignore line: [ /opt/psi/Programming/Python/3.9.10/include]
+        ignore line: [ /opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/include]
+        ignore line: [ /opt/psi/Programming/gcc/13.1.0/include]
+        ignore line: [ /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include]
+        ignore line: [ /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 4254abc29aefb53f238c693ac9622b08]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ec13c.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.o /tmp/ccStXhMZ.s]
+        ignore line: [GNU assembler version 2.27 (x86_64-redhat-linux) using BFD version version 2.27-44.base.el7_9.1]
+        ignore line: [COMPILER_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/:/opt/psi/Programming/Python/3.9.10/lib64/../lib64/:/opt/psi/Programming/Python/3.9.10/lib/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib64/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib/../lib64/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/opt/psi/Programming/Python/3.9.10/lib64/:/opt/psi/Programming/Python/3.9.10/lib/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/:/opt/psi/Programming/gcc/13.1.0/lib64/:/opt/psi/Programming/gcc/13.1.0/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4/:/usr/lib/x86_64-linux-gnu/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_ec13c]
+        ignore line: [/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ec13c.dir/link.txt --verbose=1]
+        ignore line: [/opt/psi/Programming/gcc/13.1.0/bin/gcc  -v CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.o -o cmTC_ec13c ]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/opt/psi/Programming/gcc/13.1.0/bin/gcc]
+        ignore line: [COLLECT_LTO_WRAPPER=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/lto-wrapper]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: /var/tmp/gsell/gcc-13.1.0/src/configure --prefix=/opt/psi/Programming/gcc/13.1.0 --enable-languages=c c++ objc obj-c++ lto fortran go --with-gmp=/opt/psi/Libraries/gmp/6.2.1 --with-mpfr=/opt/psi/Libraries/mpfr/4.2.0 --with-mpc=/opt/psi/Libraries/mpc/1.3.1 --enable-lto --disable-multilib --with-pkgversion=''\\''PSI Environment Module'\\''' --with-build-config=bootstrap-debug]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 13.1.0 ('PSI Environment Module') ]
+        ignore line: [COMPILER_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/:/opt/psi/Programming/Python/3.9.10/lib64/../lib64/:/opt/psi/Programming/Python/3.9.10/lib/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib64/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib/../lib64/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/opt/psi/Programming/Python/3.9.10/lib64/:/opt/psi/Programming/Python/3.9.10/lib/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/:/opt/psi/Programming/gcc/13.1.0/lib64/:/opt/psi/Programming/gcc/13.1.0/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4/:/usr/lib/x86_64-linux-gnu/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ec13c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ec13c.']
+        link line: [ /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/collect2 -plugin /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/liblto_plugin.so -plugin-opt=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc1Hhfi4.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_ec13c /lib/../lib64/crt1.o /lib/../lib64/crti.o /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtbegin.o -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0 -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc -L/opt/psi/Programming/Python/3.9.10/lib64/../lib64 -L/opt/psi/Programming/Python/3.9.10/lib/../lib64 -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64 -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64 -L/opt/psi/Programming/gcc/13.1.0/lib64/../lib64 -L/opt/psi/Programming/gcc/13.1.0/lib/../lib64 -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/opt/psi/Programming/Python/3.9.10/lib64 -L/opt/psi/Programming/Python/3.9.10/lib -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64 -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib -L/opt/psi/Programming/gcc/13.1.0/lib64 -L/opt/psi/Programming/gcc/13.1.0/lib -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64 -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7 -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7 -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4 -L/usr/lib/x86_64-linux-gnu -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../.. CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtend.o /lib/../lib64/crtn.o]
+          arg [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cc1Hhfi4.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_ec13c] ==> ignore
+          arg [/lib/../lib64/crt1.o] ==> obj [/lib/../lib64/crt1.o]
+          arg [/lib/../lib64/crti.o] ==> obj [/lib/../lib64/crti.o]
+          arg [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtbegin.o] ==> obj [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtbegin.o]
+          arg [-L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0] ==> dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0]
+          arg [-L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc] ==> dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc]
+          arg [-L/opt/psi/Programming/Python/3.9.10/lib64/../lib64] ==> dir [/opt/psi/Programming/Python/3.9.10/lib64/../lib64]
+          arg [-L/opt/psi/Programming/Python/3.9.10/lib/../lib64] ==> dir [/opt/psi/Programming/Python/3.9.10/lib/../lib64]
+          arg [-L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64] ==> dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64]
+          arg [-L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64] ==> dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64]
+          arg [-L/opt/psi/Programming/gcc/13.1.0/lib64/../lib64] ==> dir [/opt/psi/Programming/gcc/13.1.0/lib64/../lib64]
+          arg [-L/opt/psi/Programming/gcc/13.1.0/lib/../lib64] ==> dir [/opt/psi/Programming/gcc/13.1.0/lib/../lib64]
+          arg [-L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64] ==> dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/opt/psi/Programming/Python/3.9.10/lib64] ==> dir [/opt/psi/Programming/Python/3.9.10/lib64]
+          arg [-L/opt/psi/Programming/Python/3.9.10/lib] ==> dir [/opt/psi/Programming/Python/3.9.10/lib]
+          arg [-L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64] ==> dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64]
+          arg [-L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib] ==> dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib]
+          arg [-L/opt/psi/Programming/gcc/13.1.0/lib64] ==> dir [/opt/psi/Programming/gcc/13.1.0/lib64]
+          arg [-L/opt/psi/Programming/gcc/13.1.0/lib] ==> dir [/opt/psi/Programming/gcc/13.1.0/lib]
+          arg [-L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib] ==> dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib]
+          arg [-L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64] ==> dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64]
+          arg [-L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin] ==> dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin]
+          arg [-L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin] ==> dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin]
+          arg [-L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7] ==> dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7]
+          arg [-L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7] ==> dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7]
+          arg [-L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin] ==> dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin]
+          arg [-L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4] ==> dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../..] ==> dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../..]
+          arg [CMakeFiles/cmTC_ec13c.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--no-as-needed] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--no-as-needed] ==> ignore
+          arg [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtend.o] ==> obj [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtend.o]
+          arg [/lib/../lib64/crtn.o] ==> obj [/lib/../lib64/crtn.o]
+        collapse obj [/lib/../lib64/crt1.o] ==> [/lib64/crt1.o]
+        collapse obj [/lib/../lib64/crti.o] ==> [/lib64/crti.o]
+        collapse obj [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtbegin.o] ==> [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtbegin.o]
+        collapse obj [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtend.o] ==> [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtend.o]
+        collapse obj [/lib/../lib64/crtn.o] ==> [/lib64/crtn.o]
+        collapse library dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0] ==> [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0]
+        collapse library dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc] ==> [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc]
+        collapse library dir [/opt/psi/Programming/Python/3.9.10/lib64/../lib64] ==> [/opt/psi/Programming/Python/3.9.10/lib64]
+        collapse library dir [/opt/psi/Programming/Python/3.9.10/lib/../lib64] ==> [/opt/psi/Programming/Python/3.9.10/lib64]
+        collapse library dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64] ==> [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64]
+        collapse library dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64] ==> [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64]
+        collapse library dir [/opt/psi/Programming/gcc/13.1.0/lib64/../lib64] ==> [/opt/psi/Programming/gcc/13.1.0/lib64]
+        collapse library dir [/opt/psi/Programming/gcc/13.1.0/lib/../lib64] ==> [/opt/psi/Programming/gcc/13.1.0/lib64]
+        collapse library dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64] ==> [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/opt/psi/Programming/Python/3.9.10/lib64] ==> [/opt/psi/Programming/Python/3.9.10/lib64]
+        collapse library dir [/opt/psi/Programming/Python/3.9.10/lib] ==> [/opt/psi/Programming/Python/3.9.10/lib]
+        collapse library dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64] ==> [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64]
+        collapse library dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib] ==> [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib]
+        collapse library dir [/opt/psi/Programming/gcc/13.1.0/lib64] ==> [/opt/psi/Programming/gcc/13.1.0/lib64]
+        collapse library dir [/opt/psi/Programming/gcc/13.1.0/lib] ==> [/opt/psi/Programming/gcc/13.1.0/lib]
+        collapse library dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib]
+        collapse library dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64]
+        collapse library dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin]
+        collapse library dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin]
+        collapse library dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7]
+        collapse library dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7]
+        collapse library dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin]
+        collapse library dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../..] ==> [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/lib64/crt1.o;/lib64/crti.o;/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtbegin.o;/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtend.o;/lib64/crtn.o]
+        implicit dirs: [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0;/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc;/opt/psi/Programming/Python/3.9.10/lib64;/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64;/opt/psi/Programming/gcc/13.1.0/lib64;/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib64;/lib64;/usr/lib64;/opt/psi/Programming/Python/3.9.10/lib;/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib;/opt/psi/Programming/gcc/13.1.0/lib;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4;/usr/lib/x86_64-linux-gnu;/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CheckIncludeFile.cmake:95 (try_compile)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CheckTypeSize.cmake:252 (check_include_file)"
+      - "cmake/SundialsIndexSize.cmake:36 (check_type_size)"
+      - "cmake/SundialsSetupCompilers.cmake:21 (include)"
+      - "CMakeLists.txt:180 (include)"
+    checks:
+      - "Looking for sys/types.h"
+    directories:
+      source: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-Wz9Hgx"
+      binary: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-Wz9Hgx"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/macros;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/tpl"
+    buildResult:
+      variable: "HAVE_SYS_TYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-Wz9Hgx
+        
+        Run Build Command(s):/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_12b88/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_12b88.dir/build.make CMakeFiles/cmTC_12b88.dir/build
+        gmake[1]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-Wz9Hgx'
+        Building C object CMakeFiles/cmTC_12b88.dir/CheckIncludeFile.c.o
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc    -o CMakeFiles/cmTC_12b88.dir/CheckIncludeFile.c.o -c /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-Wz9Hgx/CheckIncludeFile.c
+        Linking C executable cmTC_12b88
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_link_script CMakeFiles/cmTC_12b88.dir/link.txt --verbose=1
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc CMakeFiles/cmTC_12b88.dir/CheckIncludeFile.c.o -o cmTC_12b88 
+        gmake[1]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-Wz9Hgx'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CheckIncludeFile.cmake:95 (try_compile)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CheckTypeSize.cmake:253 (check_include_file)"
+      - "cmake/SundialsIndexSize.cmake:36 (check_type_size)"
+      - "cmake/SundialsSetupCompilers.cmake:21 (include)"
+      - "CMakeLists.txt:180 (include)"
+    checks:
+      - "Looking for stdint.h"
+    directories:
+      source: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-7kcvQ8"
+      binary: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-7kcvQ8"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/macros;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/tpl"
+    buildResult:
+      variable: "HAVE_STDINT_H"
+      cached: true
+      stdout: |
+        Change Dir: /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-7kcvQ8
+        
+        Run Build Command(s):/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f99cd/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_f99cd.dir/build.make CMakeFiles/cmTC_f99cd.dir/build
+        gmake[1]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-7kcvQ8'
+        Building C object CMakeFiles/cmTC_f99cd.dir/CheckIncludeFile.c.o
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc    -o CMakeFiles/cmTC_f99cd.dir/CheckIncludeFile.c.o -c /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-7kcvQ8/CheckIncludeFile.c
+        Linking C executable cmTC_f99cd
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f99cd.dir/link.txt --verbose=1
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc CMakeFiles/cmTC_f99cd.dir/CheckIncludeFile.c.o -o cmTC_f99cd 
+        gmake[1]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-7kcvQ8'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CheckIncludeFile.cmake:95 (try_compile)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CheckTypeSize.cmake:254 (check_include_file)"
+      - "cmake/SundialsIndexSize.cmake:36 (check_type_size)"
+      - "cmake/SundialsSetupCompilers.cmake:21 (include)"
+      - "CMakeLists.txt:180 (include)"
+    checks:
+      - "Looking for stddef.h"
+    directories:
+      source: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-4IKIVK"
+      binary: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-4IKIVK"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/macros;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/tpl"
+    buildResult:
+      variable: "HAVE_STDDEF_H"
+      cached: true
+      stdout: |
+        Change Dir: /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-4IKIVK
+        
+        Run Build Command(s):/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_82b66/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_82b66.dir/build.make CMakeFiles/cmTC_82b66.dir/build
+        gmake[1]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-4IKIVK'
+        Building C object CMakeFiles/cmTC_82b66.dir/CheckIncludeFile.c.o
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc    -o CMakeFiles/cmTC_82b66.dir/CheckIncludeFile.c.o -c /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-4IKIVK/CheckIncludeFile.c
+        Linking C executable cmTC_82b66
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_link_script CMakeFiles/cmTC_82b66.dir/link.txt --verbose=1
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc CMakeFiles/cmTC_82b66.dir/CheckIncludeFile.c.o -o cmTC_82b66 
+        gmake[1]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-4IKIVK'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CheckTypeSize.cmake:148 (try_compile)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CheckTypeSize.cmake:273 (__check_type_size_impl)"
+      - "cmake/SundialsIndexSize.cmake:36 (check_type_size)"
+      - "cmake/SundialsSetupCompilers.cmake:21 (include)"
+      - "CMakeLists.txt:180 (include)"
+    checks:
+      - "Check size of int64_t"
+    directories:
+      source: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-TFjKsn"
+      binary: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-TFjKsn"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/macros;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/tpl"
+    buildResult:
+      variable: "HAVE_HAS_int64_t"
+      cached: true
+      stdout: |
+        Change Dir: /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-TFjKsn
+        
+        Run Build Command(s):/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d05f9/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_d05f9.dir/build.make CMakeFiles/cmTC_d05f9.dir/build
+        gmake[1]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-TFjKsn'
+        Building C object CMakeFiles/cmTC_d05f9.dir/HAS_int64_t.c.o
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc    -o CMakeFiles/cmTC_d05f9.dir/HAS_int64_t.c.o -c /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-TFjKsn/HAS_int64_t.c
+        Linking C executable cmTC_d05f9
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d05f9.dir/link.txt --verbose=1
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc CMakeFiles/cmTC_d05f9.dir/HAS_int64_t.c.o -o cmTC_d05f9 
+        gmake[1]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-TFjKsn'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CheckCSourceCompiles.cmake:76 (cmake_check_source_compiles)"
+      - "cmake/SundialsSetupCompilers.cmake:157 (check_c_source_compiles)"
+      - "CMakeLists.txt:180 (include)"
+    checks:
+      - "Performing Test SUNDIALS_C_COMPILER_HAS_BUILTIN_EXPECT"
+    directories:
+      source: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-kPQSt0"
+      binary: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-kPQSt0"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/macros;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/tpl"
+    buildResult:
+      variable: "SUNDIALS_C_COMPILER_HAS_BUILTIN_EXPECT"
+      cached: true
+      stdout: |
+        Change Dir: /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-kPQSt0
+        
+        Run Build Command(s):/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_39b36/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_39b36.dir/build.make CMakeFiles/cmTC_39b36.dir/build
+        gmake[1]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-kPQSt0'
+        Building C object CMakeFiles/cmTC_39b36.dir/src.c.o
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc -DSUNDIALS_C_COMPILER_HAS_BUILTIN_EXPECT  -std=gnu99 -o CMakeFiles/cmTC_39b36.dir/src.c.o -c /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-kPQSt0/src.c
+        Linking C executable cmTC_39b36
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_link_script CMakeFiles/cmTC_39b36.dir/link.txt --verbose=1
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc CMakeFiles/cmTC_39b36.dir/src.c.o -o cmTC_39b36 
+        gmake[1]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-kPQSt0'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CheckCSourceCompiles.cmake:76 (cmake_check_source_compiles)"
+      - "cmake/SundialsSetupCompilers.cmake:175 (check_c_source_compiles)"
+      - "CMakeLists.txt:180 (include)"
+    checks:
+      - "Performing Test SUNDIALS_C_COMPILER_HAS_ATTRIBUTE_ASSUME"
+    directories:
+      source: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-3xTwYD"
+      binary: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-3xTwYD"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/macros;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/tpl"
+    buildResult:
+      variable: "SUNDIALS_C_COMPILER_HAS_ATTRIBUTE_ASSUME"
+      cached: true
+      stdout: |
+        Change Dir: /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-3xTwYD
+        
+        Run Build Command(s):/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_fc007/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_fc007.dir/build.make CMakeFiles/cmTC_fc007.dir/build
+        gmake[1]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-3xTwYD'
+        Building C object CMakeFiles/cmTC_fc007.dir/src.c.o
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc -DSUNDIALS_C_COMPILER_HAS_ATTRIBUTE_ASSUME  -std=gnu99 -o CMakeFiles/cmTC_fc007.dir/src.c.o -c /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-3xTwYD/src.c
+        Linking C executable cmTC_fc007
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_link_script CMakeFiles/cmTC_fc007.dir/link.txt --verbose=1
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc CMakeFiles/cmTC_fc007.dir/src.c.o -o cmTC_fc007 
+        gmake[1]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-3xTwYD'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CheckCSourceCompiles.cmake:76 (cmake_check_source_compiles)"
+      - "cmake/SundialsSetupCompilers.cmake:225 (check_c_source_compiles)"
+      - "CMakeLists.txt:180 (include)"
+    checks:
+      - "Performing Test SUNDIALS_C_COMPILER_HAS_ATTRIBUTE_UNUSED"
+    directories:
+      source: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-Y9cYWh"
+      binary: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-Y9cYWh"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/macros;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/tpl"
+    buildResult:
+      variable: "SUNDIALS_C_COMPILER_HAS_ATTRIBUTE_UNUSED"
+      cached: true
+      stdout: |
+        Change Dir: /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-Y9cYWh
+        
+        Run Build Command(s):/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b6ee2/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_b6ee2.dir/build.make CMakeFiles/cmTC_b6ee2.dir/build
+        gmake[1]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-Y9cYWh'
+        Building C object CMakeFiles/cmTC_b6ee2.dir/src.c.o
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc -DSUNDIALS_C_COMPILER_HAS_ATTRIBUTE_UNUSED  -std=gnu99 -o CMakeFiles/cmTC_b6ee2.dir/src.c.o -c /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-Y9cYWh/src.c
+        Linking C executable cmTC_b6ee2
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b6ee2.dir/link.txt --verbose=1
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc CMakeFiles/cmTC_b6ee2.dir/src.c.o -o cmTC_b6ee2 
+        gmake[1]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-Y9cYWh'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "cmake/tpl/SundialsPOSIXTimers.cmake:66 (try_compile)"
+      - "cmake/tpl/SundialsPOSIXTimers.cmake:75 (posix_timers_test)"
+      - "cmake/SundialsSetupCompilers.cmake:235 (include)"
+      - "CMakeLists.txt:180 (include)"
+    directories:
+      source: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST"
+      binary: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST"
+    buildResult:
+      variable: "COMPILE_OK"
+      cached: true
+      stdout: |
+        Change Dir: /data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST
+        
+        Run Build Command(s):/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile && /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -S/data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST -B/data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST --check-build-system CMakeFiles/Makefile.cmake 0
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_progress_start /data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST/CMakeFiles /data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST//CMakeFiles/progress.marks
+        /usr/bin/gmake  -f CMakeFiles/Makefile2 all
+        gmake[1]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST'
+        /usr/bin/gmake  -f CMakeFiles/ltest.dir/build.make CMakeFiles/ltest.dir/depend
+        gmake[2]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST'
+        cd /data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST && /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_depends "Unix Makefiles" /data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST /data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST /data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST /data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST /data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST/CMakeFiles/ltest.dir/DependInfo.cmake
+        Dependee "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST/CMakeFiles/ltest.dir/DependInfo.cmake" is newer than depender "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST/CMakeFiles/ltest.dir/depend.internal".
+        Dependee "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST/CMakeFiles/ltest.dir/depend.internal".
+        Scanning dependencies of target ltest
+        gmake[2]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST'
+        /usr/bin/gmake  -f CMakeFiles/ltest.dir/build.make CMakeFiles/ltest.dir/build
+        gmake[2]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST'
+        [ 50%] Building C object CMakeFiles/ltest.dir/ltest.c.o
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc   -O2 -g -DNDEBUG -std=gnu99 -o CMakeFiles/ltest.dir/ltest.c.o -c /data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST/ltest.c
+        [100%] Linking C executable ltest
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_link_script CMakeFiles/ltest.dir/link.txt --verbose=1
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc -O2 -g -DNDEBUG CMakeFiles/ltest.dir/ltest.c.o -o ltest 
+        gmake[2]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST'
+        [100%] Built target ltest
+        gmake[1]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST'
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_progress_start /data/project/general/ans/COD/SUNDIALS/BUILDDIR/POSIX_TIMER_TEST/CMakeFiles 0
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CheckCSourceCompiles.cmake:76 (cmake_check_source_compiles)"
+      - "cmake/SundialsSetupCompilers.cmake:253 (check_c_source_compiles)"
+      - "CMakeLists.txt:180 (include)"
+    checks:
+      - "Performing Test COMPILER_HAS_DEPRECATED_MSG"
+    directories:
+      source: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LbRf8W"
+      binary: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LbRf8W"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/macros;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/tpl"
+    buildResult:
+      variable: "COMPILER_HAS_DEPRECATED_MSG"
+      cached: true
+      stdout: |
+        Change Dir: /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LbRf8W
+        
+        Run Build Command(s):/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_96782/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_96782.dir/build.make CMakeFiles/cmTC_96782.dir/build
+        gmake[1]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LbRf8W'
+        Building C object CMakeFiles/cmTC_96782.dir/src.c.o
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc -DCOMPILER_HAS_DEPRECATED_MSG  -std=gnu99 -o CMakeFiles/cmTC_96782.dir/src.c.o -c /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LbRf8W/src.c
+        /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LbRf8W/src.c: In function ‘main’:
+        /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LbRf8W/src.c:4:3: warning: ‘somefunc’ is deprecated: test [-Wdeprecated-declarations]
+            4 |   int main(void) { return somefunc();}
+              |   ^~~
+        /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LbRf8W/src.c:3:45: note: declared here
+            3 |   __attribute__ ((__deprecated__(msg))) int somefunc(void) { return 0; }
+              |                                             ^~~~~~~~
+        Linking C executable cmTC_96782
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_link_script CMakeFiles/cmTC_96782.dir/link.txt --verbose=1
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc CMakeFiles/cmTC_96782.dir/src.c.o -o cmTC_96782 
+        gmake[1]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LbRf8W'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeDetermineFortranCompiler.cmake:179 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "cmake/SundialsSetupFortran.cmake:25 (enable_language)"
+      - "cmake/SundialsSetupCompilers.cmake:359 (include)"
+      - "CMakeLists.txt:180 (include)"
+    message: |
+      Compiling the Fortran compiler identification source file "CMakeFortranCompilerId.F" succeeded.
+      Compiler: /opt/psi/Programming/gcc/13.1.0/bin/gfortran 
+      Build flags: 
+      Id flags: -v 
+      
+      The output was:
+      0
+      Driving: /opt/psi/Programming/gcc/13.1.0/bin/gfortran -v CMakeFortranCompilerId.F -l gfortran -l m -shared-libgcc
+      Using built-in specs.
+      COLLECT_GCC=/opt/psi/Programming/gcc/13.1.0/bin/gfortran
+      COLLECT_LTO_WRAPPER=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/lto-wrapper
+      Target: x86_64-pc-linux-gnu
+      Configured with: /var/tmp/gsell/gcc-13.1.0/src/configure --prefix=/opt/psi/Programming/gcc/13.1.0 --enable-languages=c,c++,objc,obj-c++,lto,fortran,go --with-gmp=/opt/psi/Libraries/gmp/6.2.1 --with-mpfr=/opt/psi/Libraries/mpfr/4.2.0 --with-mpc=/opt/psi/Libraries/mpc/1.3.1 --enable-lto --disable-multilib --with-pkgversion=''\\''PSI Environment Module'\\''' --with-build-config=bootstrap-debug
+      Thread model: posix
+      Supported LTO compression algorithms: zlib
+      gcc version 13.1.0 ('PSI Environment Module') 
+      COLLECT_GCC_OPTIONS='-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a-'
+       /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/f951 CMakeFortranCompilerId.F -ffixed-form -cpp=/tmp/ccIDZlch.f90 -quiet -v -iprefix /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/ CMakeFortranCompilerId.F -quiet -dumpdir a- -dumpbase CMakeFortranCompilerId.F -dumpbase-ext .F -mtune=generic -march=x86-64 -version -fintrinsic-modules-path /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/finclude -o /tmp/cc6ja4PW.s
+      GNU Fortran ('PSI Environment Module') version 13.1.0 (x86_64-pc-linux-gnu)
+      	compiled by GNU C version 13.1.0, GMP version 6.2.1, MPFR version 4.2.0, MPC version 1.3.1, isl version none
+      GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+      ignoring nonexistent directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../x86_64-pc-linux-gnu/include"
+      ignoring duplicate directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include"
+      ignoring duplicate directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../include"
+      ignoring duplicate directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed"
+      ignoring nonexistent directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../x86_64-pc-linux-gnu/include"
+      ignoring duplicate directory "/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include"
+      #include "..." search starts here:
+      #include <...> search starts here:
+       /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/finclude
+       /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/include
+       /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/include
+       /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/pstl/include
+       /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include
+       /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/include
+       /opt/psi/Programming/Python/3.9.10/include
+       /opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/include
+       /opt/psi/Programming/gcc/13.1.0/include
+       /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include
+       /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed
+       /usr/local/include
+       /usr/include
+      End of search list.
+      COLLECT_GCC_OPTIONS='-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a-'
+       as -v --64 -o /tmp/ccgmnSxC.o /tmp/cc6ja4PW.s
+      GNU assembler version 2.27 (x86_64-redhat-linux) using BFD version version 2.27-44.base.el7_9.1
+      Reading specs from /opt/psi/Programming/gcc/13.1.0/lib64/../lib64/libgfortran.spec
+      rename spec lib to liborig
+      COLLECT_GCC_OPTIONS='-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a-'
+      COMPILER_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/
+      LIBRARY_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/:/opt/psi/Programming/Python/3.9.10/lib64/../lib64/:/opt/psi/Programming/Python/3.9.10/lib/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib64/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib/../lib64/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/opt/psi/Programming/Python/3.9.10/lib64/:/opt/psi/Programming/Python/3.9.10/lib/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/:/opt/psi/Programming/gcc/13.1.0/lib64/:/opt/psi/Programming/gcc/13.1.0/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4/:/usr/lib/x86_64-linux-gnu/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../:/lib/:/usr/lib/
+      COLLECT_GCC_OPTIONS='-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a.'
+       /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/collect2 -plugin /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/liblto_plugin.so -plugin-opt=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccgqrhhi.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lquadmath -plugin-opt=-pass-through=-lm -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 /lib/../lib64/crt1.o /lib/../lib64/crti.o /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtbegin.o -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0 -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc -L/opt/psi/Programming/Python/3.9.10/lib64/../lib64 -L/opt/psi/Programming/Python/3.9.10/lib/../lib64 -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64 -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64 -L/opt/psi/Programming/gcc/13.1.0/lib64/../lib64 -L/opt/psi/Programming/gcc/13.1.0/lib/../lib64 -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/opt/psi/Programming/Python/3.9.10/lib64 -L/opt/psi/Programming/Python/3.9.10/lib -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64 -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib -L/opt/psi/Programming/gcc/13.1.0/lib64 -L/opt/psi/Programming/gcc/13.1.0/lib -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64 -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7 -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7 -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4 -L/usr/lib/x86_64-linux-gnu -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../.. /tmp/ccgmnSxC.o -lgfortran -lm -lgcc_s -lgcc -lquadmath -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtend.o /lib/../lib64/crtn.o
+      COLLECT_GCC_OPTIONS='-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a.'
+      
+      
+      Compilation of the Fortran compiler identification source "CMakeFortranCompilerId.F" produced "a.out"
+      
+      The Fortran compiler identification is GNU, found in:
+        /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/3.26.3/CompilerIdFortran/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeTestFortranCompiler.cmake:20 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "cmake/SundialsSetupFortran.cmake:25 (enable_language)"
+      - "cmake/SundialsSetupCompilers.cmake:359 (include)"
+      - "CMakeLists.txt:180 (include)"
+    checks:
+      - "Detecting Fortran compiler ABI info"
+    directories:
+      source: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-E5tb3C"
+      binary: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-E5tb3C"
+    cmakeVariables:
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_Fortran_FLAGS: ""
+      CMAKE_Fortran_FLAGS_DEBUG: "-g"
+      CMAKE_MODULE_PATH: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/macros;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/tpl"
+    buildResult:
+      variable: "CMAKE_Fortran_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-E5tb3C
+        
+        Run Build Command(s):/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_26d52/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_26d52.dir/build.make CMakeFiles/cmTC_26d52.dir/build
+        gmake[1]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-E5tb3C'
+        Building Fortran object CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o
+        /opt/psi/Programming/gcc/13.1.0/bin/gfortran   -v -c /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeFortranCompilerABI.F90 -o CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o
+        Using built-in specs.
+        COLLECT_GCC=/opt/psi/Programming/gcc/13.1.0/bin/gfortran
+        Target: x86_64-pc-linux-gnu
+        Configured with: /var/tmp/gsell/gcc-13.1.0/src/configure --prefix=/opt/psi/Programming/gcc/13.1.0 --enable-languages=c,c++,objc,obj-c++,lto,fortran,go --with-gmp=/opt/psi/Libraries/gmp/6.2.1 --with-mpfr=/opt/psi/Libraries/mpfr/4.2.0 --with-mpc=/opt/psi/Libraries/mpc/1.3.1 --enable-lto --disable-multilib --with-pkgversion=''\\''PSI Environment Module'\\''' --with-build-config=bootstrap-debug
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 13.1.0 ('PSI Environment Module') 
+        COLLECT_GCC_OPTIONS='-v' '-c' '-o' 'CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_26d52.dir/'
+         /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/f951 /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeFortranCompilerABI.F90 -cpp=/tmp/ccMrzWxG.f90 -quiet -v -iprefix /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/ /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeFortranCompilerABI.F90 -quiet -dumpdir CMakeFiles/cmTC_26d52.dir/ -dumpbase CMakeFortranCompilerABI.F90.F90 -dumpbase-ext .F90 -mtune=generic -march=x86-64 -version -fintrinsic-modules-path /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/finclude -o /tmp/ccABUg3m.s
+        GNU Fortran ('PSI Environment Module') version 13.1.0 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 13.1.0, GMP version 6.2.1, MPFR version 4.2.0, MPC version 1.3.1, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../x86_64-pc-linux-gnu/include"
+        ignoring duplicate directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include"
+        ignoring duplicate directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../include"
+        ignoring duplicate directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed"
+        ignoring nonexistent directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../x86_64-pc-linux-gnu/include"
+        ignoring duplicate directory "/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/finclude
+         /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/include
+         /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/include
+         /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/pstl/include
+         /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include
+         /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/include
+         /opt/psi/Programming/Python/3.9.10/include
+         /opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/include
+         /opt/psi/Programming/gcc/13.1.0/include
+         /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include
+         /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed
+         /usr/local/include
+         /usr/include
+        End of search list.
+        COLLECT_GCC_OPTIONS='-v' '-c' '-o' 'CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_26d52.dir/'
+         as -v --64 -o CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o /tmp/ccABUg3m.s
+        GNU assembler version 2.27 (x86_64-redhat-linux) using BFD version version 2.27-44.base.el7_9.1
+        COMPILER_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/
+        LIBRARY_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/:/opt/psi/Programming/Python/3.9.10/lib64/../lib64/:/opt/psi/Programming/Python/3.9.10/lib/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib64/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib/../lib64/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/opt/psi/Programming/Python/3.9.10/lib64/:/opt/psi/Programming/Python/3.9.10/lib/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/:/opt/psi/Programming/gcc/13.1.0/lib64/:/opt/psi/Programming/gcc/13.1.0/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4/:/usr/lib/x86_64-linux-gnu/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-c' '-o' 'CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.'
+        Linking Fortran executable cmTC_26d52
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_link_script CMakeFiles/cmTC_26d52.dir/link.txt --verbose=1
+        /opt/psi/Programming/gcc/13.1.0/bin/gfortran  -v CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o -o cmTC_26d52 
+        Driving: /opt/psi/Programming/gcc/13.1.0/bin/gfortran -v CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o -o cmTC_26d52 -l gfortran -l m -shared-libgcc
+        Using built-in specs.
+        COLLECT_GCC=/opt/psi/Programming/gcc/13.1.0/bin/gfortran
+        COLLECT_LTO_WRAPPER=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/lto-wrapper
+        Target: x86_64-pc-linux-gnu
+        Configured with: /var/tmp/gsell/gcc-13.1.0/src/configure --prefix=/opt/psi/Programming/gcc/13.1.0 --enable-languages=c,c++,objc,obj-c++,lto,fortran,go --with-gmp=/opt/psi/Libraries/gmp/6.2.1 --with-mpfr=/opt/psi/Libraries/mpfr/4.2.0 --with-mpc=/opt/psi/Libraries/mpc/1.3.1 --enable-lto --disable-multilib --with-pkgversion=''\\''PSI Environment Module'\\''' --with-build-config=bootstrap-debug
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 13.1.0 ('PSI Environment Module') 
+        Reading specs from /opt/psi/Programming/gcc/13.1.0/lib64/../lib64/libgfortran.spec
+        rename spec lib to liborig
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_26d52' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_26d52-'
+        COMPILER_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/
+        LIBRARY_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/:/opt/psi/Programming/Python/3.9.10/lib64/../lib64/:/opt/psi/Programming/Python/3.9.10/lib/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib64/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib/../lib64/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/opt/psi/Programming/Python/3.9.10/lib64/:/opt/psi/Programming/Python/3.9.10/lib/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/:/opt/psi/Programming/gcc/13.1.0/lib64/:/opt/psi/Programming/gcc/13.1.0/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4/:/usr/lib/x86_64-linux-gnu/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_26d52' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_26d52.'
+         /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/collect2 -plugin /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/liblto_plugin.so -plugin-opt=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc8r4SSO.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lquadmath -plugin-opt=-pass-through=-lm -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_26d52 /lib/../lib64/crt1.o /lib/../lib64/crti.o /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtbegin.o -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0 -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc -L/opt/psi/Programming/Python/3.9.10/lib64/../lib64 -L/opt/psi/Programming/Python/3.9.10/lib/../lib64 -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64 -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64 -L/opt/psi/Programming/gcc/13.1.0/lib64/../lib64 -L/opt/psi/Programming/gcc/13.1.0/lib/../lib64 -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/opt/psi/Programming/Python/3.9.10/lib64 -L/opt/psi/Programming/Python/3.9.10/lib -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64 -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib -L/opt/psi/Programming/gcc/13.1.0/lib64 -L/opt/psi/Programming/gcc/13.1.0/lib -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64 -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7 -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7 -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4 -L/usr/lib/x86_64-linux-gnu -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../.. CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o -lgfortran -lm -lgcc_s -lgcc -lquadmath -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtend.o /lib/../lib64/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_26d52' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_26d52.'
+        gmake[1]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-E5tb3C'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeTestFortranCompiler.cmake:20 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "cmake/SundialsSetupFortran.cmake:25 (enable_language)"
+      - "cmake/SundialsSetupCompilers.cmake:359 (include)"
+      - "CMakeLists.txt:180 (include)"
+    message: |
+      Parsed Fortran implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/finclude]
+          add: [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/include]
+          add: [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/include]
+          add: [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/pstl/include]
+          add: [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include]
+          add: [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/include]
+          add: [/opt/psi/Programming/Python/3.9.10/include]
+          add: [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/include]
+          add: [/opt/psi/Programming/gcc/13.1.0/include]
+          add: [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include]
+          add: [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed]
+          add: [/usr/local/include]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/finclude] ==> [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/finclude]
+        collapse include dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/include] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/include]
+        collapse include dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/include] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/include]
+        collapse include dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/pstl/include] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/pstl/include]
+        collapse include dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include]
+        collapse include dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/include] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/include]
+        collapse include dir [/opt/psi/Programming/Python/3.9.10/include] ==> [/opt/psi/Programming/Python/3.9.10/include]
+        collapse include dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/include] ==> [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/include]
+        collapse include dir [/opt/psi/Programming/gcc/13.1.0/include] ==> [/opt/psi/Programming/gcc/13.1.0/include]
+        collapse include dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include] ==> [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/include]
+        collapse include dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed] ==> [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/finclude;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/include;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/include;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/pstl/include;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/include;/opt/psi/Programming/Python/3.9.10/include;/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/include;/opt/psi/Programming/gcc/13.1.0/include;/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/include;/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed;/usr/local/include;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeDetermineCompilerABI.cmake:152 (message)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeTestFortranCompiler.cmake:20 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "cmake/SundialsSetupFortran.cmake:25 (enable_language)"
+      - "cmake/SundialsSetupCompilers.cmake:359 (include)"
+      - "CMakeLists.txt:180 (include)"
+    message: |
+      Parsed Fortran implicit link information:
+        link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-E5tb3C]
+        ignore line: []
+        ignore line: [Run Build Command(s):/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_26d52/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_26d52.dir/build.make CMakeFiles/cmTC_26d52.dir/build]
+        ignore line: [gmake[1]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-E5tb3C']
+        ignore line: [Building Fortran object CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o]
+        ignore line: [/opt/psi/Programming/gcc/13.1.0/bin/gfortran   -v -c /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeFortranCompilerABI.F90 -o CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/opt/psi/Programming/gcc/13.1.0/bin/gfortran]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: /var/tmp/gsell/gcc-13.1.0/src/configure --prefix=/opt/psi/Programming/gcc/13.1.0 --enable-languages=c c++ objc obj-c++ lto fortran go --with-gmp=/opt/psi/Libraries/gmp/6.2.1 --with-mpfr=/opt/psi/Libraries/mpfr/4.2.0 --with-mpc=/opt/psi/Libraries/mpc/1.3.1 --enable-lto --disable-multilib --with-pkgversion=''\\''PSI Environment Module'\\''' --with-build-config=bootstrap-debug]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 13.1.0 ('PSI Environment Module') ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-c' '-o' 'CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_26d52.dir/']
+        ignore line: [ /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/f951 /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeFortranCompilerABI.F90 -cpp=/tmp/ccMrzWxG.f90 -quiet -v -iprefix /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/ /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CMakeFortranCompilerABI.F90 -quiet -dumpdir CMakeFiles/cmTC_26d52.dir/ -dumpbase CMakeFortranCompilerABI.F90.F90 -dumpbase-ext .F90 -mtune=generic -march=x86-64 -version -fintrinsic-modules-path /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/finclude -o /tmp/ccABUg3m.s]
+        ignore line: [GNU Fortran ('PSI Environment Module') version 13.1.0 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 13.1.0  GMP version 6.2.1  MPFR version 4.2.0  MPC version 1.3.1  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [ignoring duplicate directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include"]
+        ignore line: [ignoring duplicate directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../include"]
+        ignore line: [ignoring duplicate directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [ignoring duplicate directory "/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/finclude]
+        ignore line: [ /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/include]
+        ignore line: [ /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/include]
+        ignore line: [ /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/pstl/include]
+        ignore line: [ /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/include]
+        ignore line: [ /afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/include]
+        ignore line: [ /opt/psi/Programming/Python/3.9.10/include]
+        ignore line: [ /opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/include]
+        ignore line: [ /opt/psi/Programming/gcc/13.1.0/include]
+        ignore line: [ /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include]
+        ignore line: [ /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/include-fixed]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-c' '-o' 'CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_26d52.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o /tmp/ccABUg3m.s]
+        ignore line: [GNU assembler version 2.27 (x86_64-redhat-linux) using BFD version version 2.27-44.base.el7_9.1]
+        ignore line: [COMPILER_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/:/opt/psi/Programming/Python/3.9.10/lib64/../lib64/:/opt/psi/Programming/Python/3.9.10/lib/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib64/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib/../lib64/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/opt/psi/Programming/Python/3.9.10/lib64/:/opt/psi/Programming/Python/3.9.10/lib/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/:/opt/psi/Programming/gcc/13.1.0/lib64/:/opt/psi/Programming/gcc/13.1.0/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4/:/usr/lib/x86_64-linux-gnu/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-c' '-o' 'CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.']
+        ignore line: [Linking Fortran executable cmTC_26d52]
+        ignore line: [/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_link_script CMakeFiles/cmTC_26d52.dir/link.txt --verbose=1]
+        ignore line: [/opt/psi/Programming/gcc/13.1.0/bin/gfortran  -v CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o -o cmTC_26d52 ]
+        ignore line: [Driving: /opt/psi/Programming/gcc/13.1.0/bin/gfortran -v CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o -o cmTC_26d52 -l gfortran -l m -shared-libgcc]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/opt/psi/Programming/gcc/13.1.0/bin/gfortran]
+        ignore line: [COLLECT_LTO_WRAPPER=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/lto-wrapper]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: /var/tmp/gsell/gcc-13.1.0/src/configure --prefix=/opt/psi/Programming/gcc/13.1.0 --enable-languages=c c++ objc obj-c++ lto fortran go --with-gmp=/opt/psi/Libraries/gmp/6.2.1 --with-mpfr=/opt/psi/Libraries/mpfr/4.2.0 --with-mpc=/opt/psi/Libraries/mpc/1.3.1 --enable-lto --disable-multilib --with-pkgversion=''\\''PSI Environment Module'\\''' --with-build-config=bootstrap-debug]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 13.1.0 ('PSI Environment Module') ]
+        ignore line: [Reading specs from /opt/psi/Programming/gcc/13.1.0/lib64/../lib64/libgfortran.spec]
+        ignore line: [rename spec lib to liborig]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_26d52' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_26d52-']
+        ignore line: [COMPILER_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/:/opt/psi/Programming/Python/3.9.10/lib64/../lib64/:/opt/psi/Programming/Python/3.9.10/lib/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib64/../lib64/:/opt/psi/Programming/gcc/13.1.0/lib/../lib64/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/opt/psi/Programming/Python/3.9.10/lib64/:/opt/psi/Programming/Python/3.9.10/lib/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/:/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/:/opt/psi/Programming/gcc/13.1.0/lib64/:/opt/psi/Programming/gcc/13.1.0/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin/:/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4/:/usr/lib/x86_64-linux-gnu/:/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_26d52' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_26d52.']
+        link line: [ /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/collect2 -plugin /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/liblto_plugin.so -plugin-opt=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc8r4SSO.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lquadmath -plugin-opt=-pass-through=-lm -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_26d52 /lib/../lib64/crt1.o /lib/../lib64/crti.o /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtbegin.o -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0 -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc -L/opt/psi/Programming/Python/3.9.10/lib64/../lib64 -L/opt/psi/Programming/Python/3.9.10/lib/../lib64 -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64 -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64 -L/opt/psi/Programming/gcc/13.1.0/lib64/../lib64 -L/opt/psi/Programming/gcc/13.1.0/lib/../lib64 -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/opt/psi/Programming/Python/3.9.10/lib64 -L/opt/psi/Programming/Python/3.9.10/lib -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64 -L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib -L/opt/psi/Programming/gcc/13.1.0/lib64 -L/opt/psi/Programming/gcc/13.1.0/lib -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64 -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7 -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7 -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin -L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4 -L/usr/lib/x86_64-linux-gnu -L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../.. CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o -lgfortran -lm -lgcc_s -lgcc -lquadmath -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtend.o /lib/../lib64/crtn.o]
+          arg [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../libexec/gcc/x86_64-pc-linux-gnu/13.1.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cc8r4SSO.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lquadmath] ==> ignore
+          arg [-plugin-opt=-pass-through=-lm] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_26d52] ==> ignore
+          arg [/lib/../lib64/crt1.o] ==> obj [/lib/../lib64/crt1.o]
+          arg [/lib/../lib64/crti.o] ==> obj [/lib/../lib64/crti.o]
+          arg [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtbegin.o] ==> obj [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtbegin.o]
+          arg [-L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0] ==> dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0]
+          arg [-L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc] ==> dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc]
+          arg [-L/opt/psi/Programming/Python/3.9.10/lib64/../lib64] ==> dir [/opt/psi/Programming/Python/3.9.10/lib64/../lib64]
+          arg [-L/opt/psi/Programming/Python/3.9.10/lib/../lib64] ==> dir [/opt/psi/Programming/Python/3.9.10/lib/../lib64]
+          arg [-L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64] ==> dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64]
+          arg [-L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64] ==> dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64]
+          arg [-L/opt/psi/Programming/gcc/13.1.0/lib64/../lib64] ==> dir [/opt/psi/Programming/gcc/13.1.0/lib64/../lib64]
+          arg [-L/opt/psi/Programming/gcc/13.1.0/lib/../lib64] ==> dir [/opt/psi/Programming/gcc/13.1.0/lib/../lib64]
+          arg [-L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64] ==> dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/opt/psi/Programming/Python/3.9.10/lib64] ==> dir [/opt/psi/Programming/Python/3.9.10/lib64]
+          arg [-L/opt/psi/Programming/Python/3.9.10/lib] ==> dir [/opt/psi/Programming/Python/3.9.10/lib]
+          arg [-L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64] ==> dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64]
+          arg [-L/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib] ==> dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib]
+          arg [-L/opt/psi/Programming/gcc/13.1.0/lib64] ==> dir [/opt/psi/Programming/gcc/13.1.0/lib64]
+          arg [-L/opt/psi/Programming/gcc/13.1.0/lib] ==> dir [/opt/psi/Programming/gcc/13.1.0/lib]
+          arg [-L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib] ==> dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib]
+          arg [-L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64] ==> dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64]
+          arg [-L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin] ==> dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin]
+          arg [-L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin] ==> dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin]
+          arg [-L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7] ==> dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7]
+          arg [-L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7] ==> dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7]
+          arg [-L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin] ==> dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin]
+          arg [-L/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4] ==> dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../..] ==> dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../..]
+          arg [CMakeFiles/cmTC_26d52.dir/CMakeFortranCompilerABI.F90.o] ==> ignore
+          arg [-lgfortran] ==> lib [gfortran]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lquadmath] ==> lib [quadmath]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtend.o] ==> obj [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtend.o]
+          arg [/lib/../lib64/crtn.o] ==> obj [/lib/../lib64/crtn.o]
+        collapse obj [/lib/../lib64/crt1.o] ==> [/lib64/crt1.o]
+        collapse obj [/lib/../lib64/crti.o] ==> [/lib64/crti.o]
+        collapse obj [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtbegin.o] ==> [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtbegin.o]
+        collapse obj [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtend.o] ==> [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtend.o]
+        collapse obj [/lib/../lib64/crtn.o] ==> [/lib64/crtn.o]
+        collapse library dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0] ==> [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0]
+        collapse library dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc] ==> [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc]
+        collapse library dir [/opt/psi/Programming/Python/3.9.10/lib64/../lib64] ==> [/opt/psi/Programming/Python/3.9.10/lib64]
+        collapse library dir [/opt/psi/Programming/Python/3.9.10/lib/../lib64] ==> [/opt/psi/Programming/Python/3.9.10/lib64]
+        collapse library dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64/../lib64] ==> [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64]
+        collapse library dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib/../lib64] ==> [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64]
+        collapse library dir [/opt/psi/Programming/gcc/13.1.0/lib64/../lib64] ==> [/opt/psi/Programming/gcc/13.1.0/lib64]
+        collapse library dir [/opt/psi/Programming/gcc/13.1.0/lib/../lib64] ==> [/opt/psi/Programming/gcc/13.1.0/lib64]
+        collapse library dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../../../lib64] ==> [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/opt/psi/Programming/Python/3.9.10/lib64] ==> [/opt/psi/Programming/Python/3.9.10/lib64]
+        collapse library dir [/opt/psi/Programming/Python/3.9.10/lib] ==> [/opt/psi/Programming/Python/3.9.10/lib]
+        collapse library dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64] ==> [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64]
+        collapse library dir [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib] ==> [/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib]
+        collapse library dir [/opt/psi/Programming/gcc/13.1.0/lib64] ==> [/opt/psi/Programming/gcc/13.1.0/lib64]
+        collapse library dir [/opt/psi/Programming/gcc/13.1.0/lib] ==> [/opt/psi/Programming/gcc/13.1.0/lib]
+        collapse library dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib]
+        collapse library dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64]
+        collapse library dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin]
+        collapse library dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin]
+        collapse library dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7]
+        collapse library dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7]
+        collapse library dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin]
+        collapse library dir [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4] ==> [/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/bin/../lib/gcc/x86_64-pc-linux-gnu/13.1.0/../../..] ==> [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib]
+        implicit libs: [gfortran;m;gcc_s;gcc;quadmath;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/lib64/crt1.o;/lib64/crti.o;/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtbegin.o;/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0/crtend.o;/lib64/crtn.o]
+        implicit dirs: [/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc/x86_64-pc-linux-gnu/13.1.0;/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib/gcc;/opt/psi/Programming/Python/3.9.10/lib64;/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib64;/opt/psi/Programming/gcc/13.1.0/lib64;/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib64;/lib64;/usr/lib64;/opt/psi/Programming/Python/3.9.10/lib;/opt/psi/Compiler/openmpi/4.1.5_slurm/gcc/13.1.0/lib;/opt/psi/Programming/gcc/13.1.0/lib;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mpi/intel64/libfabric/lib;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/ipp/lib/intel64;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/mkl/lib/intel64_lin;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64/gcc4.7;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/daal/lib/intel64_lin;/afs/psi.ch/sys/psi.pmod6/Programming/intel/19.5/compilers_and_libraries_2019.5.281/linux/tbb/lib/intel64_lin/gcc4.4;/usr/lib/x86_64-linux-gnu;/afs/psi.ch/sys/psi.merlin/Programming/gcc/13.1.0/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "cmake/SundialsSetupFortran.cmake:62 (try_compile)"
+      - "cmake/SundialsSetupCompilers.cmake:359 (include)"
+      - "CMakeLists.txt:180 (include)"
+    directories:
+      source: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR"
+      binary: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR"
+    buildResult:
+      variable: "FTEST_OK"
+      cached: true
+      stdout: |
+        Change Dir: /data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR
+        
+        Run Build Command(s):/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile && /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -S/data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR -B/data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR --check-build-system CMakeFiles/Makefile.cmake 0
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_progress_start /data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR/CMakeFiles /data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR//CMakeFiles/progress.marks
+        /usr/bin/gmake  -f CMakeFiles/Makefile2 all
+        gmake[1]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR'
+        /usr/bin/gmake  -f CMakeFiles/ftest.dir/build.make CMakeFiles/ftest.dir/depend
+        gmake[2]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR'
+        cd /data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR && /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_depends "Unix Makefiles" /data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR /data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR /data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR /data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR /data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR/CMakeFiles/ftest.dir/DependInfo.cmake
+        Dependee "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR/CMakeFiles/ftest.dir/DependInfo.cmake" is newer than depender "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR/CMakeFiles/ftest.dir/depend.internal".
+        Dependee "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR/CMakeFiles/ftest.dir/depend.internal".
+        Scanning dependencies of target ftest
+        gmake[2]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR'
+        /usr/bin/gmake  -f CMakeFiles/ftest.dir/build.make CMakeFiles/ftest.dir/build
+        gmake[2]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR'
+        [ 50%] Building Fortran object CMakeFiles/ftest.dir/ftest.f90.o
+        /opt/psi/Programming/gcc/13.1.0/bin/gfortran   -O2 -g -DNDEBUG -c /data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR/ftest.f90 -o CMakeFiles/ftest.dir/ftest.f90.o
+        [100%] Linking Fortran executable ftest
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_link_script CMakeFiles/ftest.dir/link.txt --verbose=1
+        /opt/psi/Programming/gcc/13.1.0/bin/gfortran -O2 -g -DNDEBUG CMakeFiles/ftest.dir/ftest.f90.o -o ftest 
+        gmake[2]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR'
+        [100%] Built target ftest
+        gmake[1]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR'
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_progress_start /data/project/general/ans/COD/SUNDIALS/BUILDDIR/F2003Test_DIR/CMakeFiles 0
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CheckCCompilerFlag.cmake:40 (cmake_check_compiler_flag)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/GenerateExportHeader.cmake:242 (check_c_compiler_flag)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/GenerateExportHeader.cmake:419 (_test_compiler_hidden_visibility)"
+      - "src/sundials/CMakeLists.txt:158 (generate_export_header)"
+    checks:
+      - "Performing Test COMPILER_HAS_HIDDEN_VISIBILITY"
+    directories:
+      source: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-F9lg3k"
+      binary: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-F9lg3k"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/macros;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/tpl"
+    buildResult:
+      variable: "COMPILER_HAS_HIDDEN_VISIBILITY"
+      cached: true
+      stdout: |
+        Change Dir: /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-F9lg3k
+        
+        Run Build Command(s):/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_887e9/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_887e9.dir/build.make CMakeFiles/cmTC_887e9.dir/build
+        gmake[1]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-F9lg3k'
+        Building C object CMakeFiles/cmTC_887e9.dir/src.c.o
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc -DCOMPILER_HAS_HIDDEN_VISIBILITY  -std=gnu99   -fvisibility=hidden -o CMakeFiles/cmTC_887e9.dir/src.c.o -c /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-F9lg3k/src.c
+        Linking C executable cmTC_887e9
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_link_script CMakeFiles/cmTC_887e9.dir/link.txt --verbose=1
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc CMakeFiles/cmTC_887e9.dir/src.c.o -o cmTC_887e9 
+        gmake[1]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-F9lg3k'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CheckCCompilerFlag.cmake:40 (cmake_check_compiler_flag)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/GenerateExportHeader.cmake:243 (check_c_compiler_flag)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/GenerateExportHeader.cmake:419 (_test_compiler_hidden_visibility)"
+      - "src/sundials/CMakeLists.txt:158 (generate_export_header)"
+    checks:
+      - "Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY"
+    directories:
+      source: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-OiL5x3"
+      binary: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-OiL5x3"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/macros;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/tpl"
+    buildResult:
+      variable: "COMPILER_HAS_HIDDEN_INLINE_VISIBILITY"
+      cached: true
+      stdout: |
+        Change Dir: /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-OiL5x3
+        
+        Run Build Command(s):/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_8e2e1/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_8e2e1.dir/build.make CMakeFiles/cmTC_8e2e1.dir/build
+        gmake[1]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-OiL5x3'
+        Building C object CMakeFiles/cmTC_8e2e1.dir/src.c.o
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc -DCOMPILER_HAS_HIDDEN_INLINE_VISIBILITY  -std=gnu99   -fvisibility-inlines-hidden -o CMakeFiles/cmTC_8e2e1.dir/src.c.o -c /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-OiL5x3/src.c
+        cc1: warning: command-line option '-fvisibility-inlines-hidden' is valid for C++/ObjC++ but not for C
+        Linking C executable cmTC_8e2e1
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8e2e1.dir/link.txt --verbose=1
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc CMakeFiles/cmTC_8e2e1.dir/src.c.o -o cmTC_8e2e1 
+        gmake[1]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-OiL5x3'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/CheckCSourceCompiles.cmake:76 (cmake_check_source_compiles)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/GenerateExportHeader.cmake:213 (check_c_source_compiles)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/GenerateExportHeader.cmake:273 (_check_c_compiler_attribute)"
+      - "/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/share/cmake-3.26/Modules/GenerateExportHeader.cmake:420 (_test_compiler_has_deprecated)"
+      - "src/sundials/CMakeLists.txt:158 (generate_export_header)"
+    checks:
+      - "Performing Test COMPILER_HAS_DEPRECATED_ATTR"
+    directories:
+      source: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LrJHuM"
+      binary: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LrJHuM"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/macros;/data/project/general/ans/COD/SUNDIALS/BUILDDIR/ida-7.1.1/cmake/tpl"
+    buildResult:
+      variable: "COMPILER_HAS_DEPRECATED_ATTR"
+      cached: true
+      stdout: |
+        Change Dir: /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LrJHuM
+        
+        Run Build Command(s):/afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7a6cf/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_7a6cf.dir/build.make CMakeFiles/cmTC_7a6cf.dir/build
+        gmake[1]: Entering directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LrJHuM'
+        Building C object CMakeFiles/cmTC_7a6cf.dir/src.c.o
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc -DCOMPILER_HAS_DEPRECATED_ATTR  -std=gnu99 -o CMakeFiles/cmTC_7a6cf.dir/src.c.o -c /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LrJHuM/src.c
+        /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LrJHuM/src.c: In function ‘main’:
+        /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LrJHuM/src.c:2:5: warning: ‘somefunc’ is deprecated [-Wdeprecated-declarations]
+            2 |     int main() { return somefunc();}
+              |     ^~~
+        /data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LrJHuM/src.c:1:37: note: declared here
+            1 | __attribute__((__deprecated__)) int somefunc() { return 0; }
+              |                                     ^~~~~~~~
+        Linking C executable cmTC_7a6cf
+        /afs/psi.ch/sys/psi.merlin/Programming/cmake/3.26.3/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7a6cf.dir/link.txt --verbose=1
+        /opt/psi/Programming/gcc/13.1.0/bin/gcc CMakeFiles/cmTC_7a6cf.dir/src.c.o -o cmTC_7a6cf 
+        gmake[1]: Leaving directory `/data/project/general/ans/COD/SUNDIALS/BUILDDIR/CMakeFiles/CMakeScratch/TryCompile-LrJHuM'
+        
+      exitCode: 0
+...

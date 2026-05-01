@@ -1,0 +1,64 @@
+* Simple 1-layer gap close/reopen test
+* Goal:
+* 1) open-gap steady state
+* 2) transient to closed-gap steady state
+* 3) transient to reopened steady state
+*
+*---- ----1---- ----2---- ----3---- ----4---- ----5---- ----6---- ----7---- ----8---- ----9--
+*         OPTION CARDS
+*---- ----1---- ----2---- ----3---- ----4---- ----5---- ----6---- ----7---- ----8---- ----9--
+000001    VERBOSITY 2
+000002    600.0
+000003    0.05      1
+100001    mox       10542.    0.1799    1.00E-3   2.71E-3   2.0E-6    1.97      22
+* small initial gap: larger than roughness sum (4.0E-6 m), but small enough to close easily
+100002    he        1.00E-5   1.0       2.55E-5
+*
+100003    aim1      3.365E-3  7790.     2.0E-6    3
+*
+* clad outer temperature table, 1 axial layer so only one temperature per row
+* Card    time(s)         Clad temp (K)
+200001    0.000000E+00    600.0
+200001    7.000000E+03    600.0
+*
+* power density table, 1 axial layer so only one value per row
+* Card    time(s)         Power (W/m)
+200002    0.000000E+00    0.0
+200002    1.000000E+03    0.0
+200002    1.100000E+03    1.0E+09
+200002    2.000000E+03    1.0E+09
+200002    2.100000E+03    0.0
+200002    4.000000E+03    0.0
+*---- ----1---- ----2---- ----3---- ----4---- ----5---- ----6---- ----7---- ----8---- ----9--
+*         FUEL CREEP RATE LAW CONSTANTS
+*---- ----1---- ----2---- ----3---- ----4---- ----5---- ----6---- ----7---- ----8---- ----9--
+*crdno    C1        C2        C3
+200003    1.0E-36   1.0       0.0
+*
+*---- ----1---- ----2---- ----3---- ----4---- ----5---- ----6---- ----7---- ----8---- ----9--
+*         FUEL STOICHIOMETRY VS BURNUP
+*---- ----1---- ----2---- ----3---- ----4---- ----5---- ----6---- ----7---- ----8---- ----9--
+*crdno    bup       stoich
+200004    0.0       1.97
+200004    100.      1.97
+*---- ----1---- ----2---- ----3---- ----4---- ----5---- ----6---- ----7---- ----8---- ----9--
+*         COOLANT PRESSURE CARD
+*---- ----1---- ----2---- ----3---- ----4---- ----5---- ----6---- ----7---- ----8---- ----9--
+*crdno    press
+200005    0.2
+* 
+* plenum temperature controls gas pressure directly through gpresf
+* Card    time(s)         Gas plenum Temp (K)
+200006    0.000000E+00    600.0
+200006    1.000000E+03    600.0
+200006    2.000000E+03    600.0
+200006    2.100000E+03    3000.0
+200006    4.000000E+03    3000.0
+*---- ----1---- ----2---- ----3---- ----4---- ----5---- ----6---- ----7---- ----8---- ----9--
+*         TIME CARD
+*---- ----1---- ----2---- ----3---- ----4---- ----5---- ----6---- ----7---- ----8---- ----9--
+*crdno    tend          dtout         hmax
+*200000    1.0000E+03    1.0000E+01    1.0000E+01 * first to steady state
+*200000    5.0000E+03    1.0000E+01    1.0000E+01 * gap close due to fuel expansion, clad kept at same temperature
+200000    3.0000E+03    1.0000E+01    1.0000E+01 * gap reopening due to increasing gap pressure and fuel cooling
+$

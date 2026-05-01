@@ -1,0 +1,1 @@
+/opt/psi/Programming/gcc/13.1.0/bin/gcc -fPIC -O2 -g -DNDEBUG -shared -Wl,-soname,libsundials_sunmatrixdense.so.5 -o libsundials_sunmatrixdense.so.5.1.1 CMakeFiles/sundials_sunmatrixdense_obj_shared.dir/sunmatrix_dense.c.o  -Wl,-rpath,/data/project/general/ans/COD/SUNDIALS/BUILDDIR/src/sundials: -lm ../../sundials/libsundials_core.so.7.1.1 

@@ -25,7 +25,11 @@ module globals
    integer icplas                               !option of clad plastic calculation (0-no, 1-yes)
    integer ifreloc                              !option of fuel relocation calculation (0-no, 1-yes)
    integer inomech                              !option of no mechanics calculation (0-no, 1-yes)
-   integer irst                                 !rstfrd number to read from for restrat
+   integer, parameter :: INIT_FRESH = 0
+   integer, parameter :: INIT_STATE_RESTART = 1
+   integer, parameter :: INIT_CONTINUE_RESTART = 2
+   integer init_mode                            !initialization mode (fresh start, state restart, continue restart)
+   integer restart_step                         !rstfrd number to read from
 
    character*4 gstate(maxz)                     !flag of gap state ('clos', 'open')
 
@@ -213,5 +217,33 @@ module globals
    real(c_double) fgrel                         !amount of fission gas released in fuel rod (mol)
    real(c_double) dfggen                        !time derivative of amount of fission gas produced in fuel rod (mol/s)
    real(c_double) dfgrel                        !time derivative of amount of fission gas released in fuel rod (mol/s)
+
+!=======================================================================
+! SUNDIALS IDA SOLVER PARAMETERS:
+! These parameters control the adaptive time-stepping and nonlinear iteration
+! behavior of the IDA DAE solver. The defaults are quite conservative (small values)
+! but can be increased if needed for problematic cases.
+   integer(c_int) maxsteps_ida             !max internal steps per output interval (default: 500)
+   integer(c_int) maxnef_ida               !max error test failures allowed (default: 10)
+   integer(c_int) maxcor_ida               !max nonlinear iterations per step (default: 4)
+   integer(c_int) verbosity                !output verbosity level: 1=minimal, 2=debug (default: 1, max: 10)
+
+!  verbosity>=2 residual monitor counters (reset by rdinp, updated in residuals())
+   integer(c_int) res_call_count           !cumulative residual evaluations
+   integer(c_int) res_niter               !Newton iteration index within current h-trial
+   real(c_double) res_last_t              !time at last residual call (used to detect new h-trial)
+   integer(c_int) in_jac_eval             !nonzero when called from jac_fd() FD loop (suppress printing)
+   integer(c_int) jac_block_open          !1 while a '---' J-stats block is open (closed by Newton C code)
+   real(c_double) cpu_start_time          !wall/CPU time at program start for elapsed display
+
+!  Per-step h-trial summary buffer (verbosity>=2; filled by C, printed by main.f90 after each IDA step)
+   integer(c_int) :: ntrial = 0           !number of trials recorded in current step
+   real(c_double) :: trial_h(24)          !step size h for each trial
+   integer(c_int) :: trial_nwt_ok(24)     !1=Newton converged, 0=Newton failed
+   integer(c_int) :: trial_nwt_iter(24)   !iteration at convergence/failure (0 if LSETUP_FAIL)
+   integer(c_int) :: trial_nwt_max(24)    !max Newton iterations allowed
+   integer(c_int) :: trial_lte_done(24)   !1 if LTE test was performed
+   integer(c_int) :: trial_lte_pass(24)   !1=LTE passed, 0=LTE failed
+   real(c_double) :: trial_lte_wrms(24)   !LTE WRMS value (ck * enorm_k)
 
 end module globals

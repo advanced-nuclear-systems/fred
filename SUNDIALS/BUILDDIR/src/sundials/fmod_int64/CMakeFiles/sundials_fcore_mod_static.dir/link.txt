@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsundials_fcore_mod.a CMakeFiles/sundials_fcore_mod_obj_static.dir/fsundials_core_mod.c.o CMakeFiles/sundials_fcore_mod_obj_static.dir/fsundials_core_mod.f90.o
+/usr/bin/ranlib libsundials_fcore_mod.a
